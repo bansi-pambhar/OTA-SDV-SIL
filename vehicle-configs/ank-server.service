@@ -1,0 +1,10 @@
+[Unit]
+Description=Eclipse Ankaios Server
+After=network.target
+
+[Service]
+ExecStart=/data/bin/ank-server --insecure --startup-config /data/ota-vehicle/vehicle-state.yaml
+Restart=always
+
+[Install]
+WantedBy=multi-user.target

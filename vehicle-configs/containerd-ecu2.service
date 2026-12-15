@@ -1,0 +1,12 @@
+[Unit]
+Description=containerd runtime for ecu2
+After=network.target
+
+[Service]
+ExecStart=/usr/bin/containerd --config /etc/containerd/config-ecu2.toml
+Restart=always
+Delegate=yes
+KillMode=process
+
+[Install]
+WantedBy=multi-user.target

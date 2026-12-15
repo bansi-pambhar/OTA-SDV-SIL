@@ -1,0 +1,9 @@
+version = 2
+root = "/data/containerd-ecu2"
+state = "/run/containerd-ecu2"
+
+[grpc]
+  address = "/run/containerd-ecu2/containerd.sock"
+
+[plugins."io.containerd.grpc.v1.cri".registry]
+  config_path = "/etc/containerd/certs.d"

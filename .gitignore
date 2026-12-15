@@ -1,0 +1,17 @@
+# VM disk images & downloaded Eclipse Leda release files (keep only launch script)
+vm/*
+!vm/run-leda-sil.sh
+
+# Registry data & runtime cloud state
+registry-data/
+cloud-server/vehicles_db.json
+cloud-server/campaigns/
+cloud-server/tmp_*
+**/__pycache__/
+
+# Rust build artifacts
+**/target/
+
+# Cryptographic keys & certificates (never push private keys; use pki/generate_pki.sh)
+pki/*
+!pki/generate_pki.sh

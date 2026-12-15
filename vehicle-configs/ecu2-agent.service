@@ -1,0 +1,10 @@
+[Unit]
+Description=ECU 2 Rust Agent
+After=containerd-ecu2.service
+
+[Service]
+ExecStart=/sbin/ip netns exec ecu2-ns /data/bin/ecu-agent ecu2 /run/containerd-ecu2/containerd.sock 10.10.0.12:9000 /var/run/netns/ecu2-ns
+Restart=always
+
+[Install]
+WantedBy=multi-user.target

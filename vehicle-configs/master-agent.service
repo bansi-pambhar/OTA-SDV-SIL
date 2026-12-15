@@ -1,0 +1,11 @@
+[Unit]
+Description=Vehicle OTA Rust Master Agent
+After=ank-server.service ecu1-agent.service ecu2-agent.service
+
+[Service]
+Environment="PATH=/data/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin"
+ExecStart=/data/bin/master-agent
+Restart=always
+
+[Install]
+WantedBy=multi-user.target
