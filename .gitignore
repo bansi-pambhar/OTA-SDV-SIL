@@ -15,3 +15,5 @@ cloud-server/tmp_*
 # Cryptographic keys & certificates (never push private keys; use pki/generate_pki.sh)
 pki/*
 !pki/generate_pki.sh
+apps/zonal-ecu-app/zonal-ecu-app
+cloud-server/vehicle_pub.pem

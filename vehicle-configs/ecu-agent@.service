@@ -1,0 +1,11 @@
+[Unit]
+Description=Rust ECU Agent for %i
+After=containerd-ecu@%i.service
+
+[Service]
+EnvironmentFile=/data/ota-vehicle/ecus/%i.env
+ExecStart=/sbin/ip netns exec ${NETNS_NAME} /data/bin/ecu-agent ${ECU_NAME} ${SOCK} ${BIND_ADDR} ${NETNS_PATH} ${ZONE}
+Restart=always
+
+[Install]
+WantedBy=multi-user.target

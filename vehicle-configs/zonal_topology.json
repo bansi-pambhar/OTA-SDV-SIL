@@ -1,0 +1,12 @@
+{
+  "ecu-bms":      { "zone": "zone1", "ip": "10.10.1.11", "safety_critical": true },
+  "ecu-inverter": { "zone": "zone1", "ip": "10.10.1.12", "safety_critical": true },
+  "ecu-braking":  { "zone": "zone1", "ip": "10.10.1.13", "safety_critical": true },
+  "ecu-camera":   { "zone": "zone2", "ip": "10.10.2.11", "safety_critical": true },
+  "ecu-radar":    { "zone": "zone2", "ip": "10.10.2.12", "safety_critical": true },
+  "ecu-planner":  { "zone": "zone2", "ip": "10.10.2.13", "safety_critical": true },
+  "ecu-hvac":     { "zone": "zone3", "ip": "10.10.3.11", "safety_critical": false },
+  "ecu-door":     { "zone": "zone3", "ip": "10.10.3.12", "safety_critical": false },
+  "ecu-lights":   { "zone": "zone3", "ip": "10.10.3.13", "safety_critical": false },
+  "ecu-ivi":      { "zone": "zone4", "ip": "10.10.4.11", "safety_critical": false }
+}
